@@ -24,3 +24,6 @@ All third-party visual, map, font, and audio assets used in **CampusQuest: Jhalw
 | Night Canteen | Sprite | @epsilon-rbtcs — Original 16×16 pixel art, drawn with Codex using Node.js | MIT | `assets/sprites/night-canteen.png` |
 | Maggi Bowl | Sprite | @epsilon-rbtcs — Original 16×16 pixel art, drawn with Codex using Node.js | MIT | `assets/sprites/maggi-bowl.png` |
 | Cold Coffee | Sprite | @epsilon-rbtcs — Original 16×16 pixel art, drawn with Codex using Node.js | MIT | `assets/sprites/cold-coffee.png` |
+| campus-signpost.png | Sprite | Kenney — [Tiny Town 1.1](https://kenney.nl/assets/tiny-town), `Tiles/tile_0083.png` from the [author’s OpenGameArt release](https://opengameart.org/content/tiny-town); added by @Pranay207, unmodified | CC0-1.0 | `assets/sprites/campus-signpost.png` |
+| quest-key.png | Sprite | Kenney — [Tiny Town 1.1](https://kenney.nl/assets/tiny-town), `Tiles/tile_0117.png` from the [author’s OpenGameArt release](https://opengameart.org/content/tiny-town); added by @Pranay207, unmodified | CC0-1.0 | `assets/sprites/quest-key.png` |
+| xp-coin.png | Sprite | Kenney — [Tiny Town 1.1](https://kenney.nl/assets/tiny-town), `Tiles/tile_0093.png` from the [author’s OpenGameArt release](https://opengameart.org/content/tiny-town); added by @Pranay207, unmodified | CC0-1.0 | `assets/sprites/xp-coin.png` |
