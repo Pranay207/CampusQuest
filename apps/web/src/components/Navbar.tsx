@@ -1,5 +1,9 @@
+import type { CSSProperties } from 'react';
+import RetroButton from './RetroButton';
+
 export type TabId = 'explore' | 'map' | 'eats' | 'profile' | 'admin';
 export type UserRole = 'student' | 'moderator';
+export type Theme = 'day' | 'night';
 
 export interface NavItem {
   id: TabId;
@@ -22,6 +26,8 @@ interface NavbarProps {
   role: UserRole;
   onNavigate: (path: `/${TabId}`) => void;
   onRoleChange: (role: UserRole) => void;
+  theme: Theme;
+  onToggleTheme: () => void;
 }
 
 function TabIcon({ id }: { id: TabId }) {
@@ -108,115 +114,80 @@ export default function Navbar({
   role,
   onNavigate,
   onRoleChange,
+  theme,
+  onToggleTheme,
 }: NavbarProps) {
   const visibleItems = NAV_ITEMS.filter((item) => !item.moderatorOnly || role === 'moderator');
-
+  const links = visibleItems.map((item) => (
+    <a
+      key={item.id}
+      href={item.path}
+      aria-current={activeTab === item.id ? 'page' : undefined}
+      className="nav-link"
+      onClick={(event) => {
+        event.preventDefault();
+        onNavigate(item.path);
+      }}
+    >
+      <TabIcon id={item.id} />
+      <span>{item.label}</span>
+    </a>
+  ));
   return (
     <>
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-3 py-3 sm:px-6">
+      <header className="site-header">
+        <div className="header-inner">
           <a
+            className="brand"
             href="/explore"
-            onClick={(e) => {
-              e.preventDefault();
+            onClick={(event) => {
+              event.preventDefault();
               onNavigate('/explore');
             }}
-            className="flex min-w-0 items-center gap-2 text-slate-900"
           >
-            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold text-white">
+            <span className="brand-mark pixel-text" aria-hidden="true">
               CQ
             </span>
-            <h1 className="truncate text-base font-semibold tracking-tight sm:text-lg">
-              {appName}
-            </h1>
+            <h1>{appName}</h1>
           </a>
-
-          <nav aria-label="Primary navigation" className="hidden items-center gap-1 md:flex">
-            {visibleItems.map((item) => {
-              const isActive = activeTab === item.id;
-              return (
-                <a
-                  key={item.id}
-                  href={item.path}
-                  aria-current={isActive ? 'page' : undefined}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigate(item.path);
-                  }}
-                  className={`inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
-                    isActive
-                      ? 'bg-indigo-50 text-indigo-700'
-                      : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'
-                  }`}
-                >
-                  <TabIcon id={item.id} />
-                  <span>{item.label}</span>
-                </a>
-              );
-            })}
+          <nav aria-label="Primary navigation" className="desktop-nav">
+            {links}
           </nav>
-
-          <div
-            className="flex shrink-0 items-center rounded-lg border border-slate-200 bg-slate-50 p-0.5 text-xs"
-            role="group"
-            aria-label="Active role preview"
-          >
-            <button
-              type="button"
-              onClick={() => onRoleChange('student')}
-              className={`rounded-md px-2 py-1 font-medium transition-colors ${
-                role === 'student'
-                  ? 'bg-white text-slate-900 shadow-xs'
-                  : 'text-slate-500 hover:text-slate-800'
-              }`}
+          <div className="header-controls">
+            <div className="role-preview" role="group" aria-label="Active role preview">
+              <RetroButton
+                variant={role === 'student' ? 'primary' : 'neutral'}
+                aria-pressed={role === 'student'}
+                onClick={() => onRoleChange('student')}
+              >
+                Student
+              </RetroButton>
+              <RetroButton
+                variant={role === 'moderator' ? 'primary' : 'neutral'}
+                aria-pressed={role === 'moderator'}
+                onClick={() => onRoleChange('moderator')}
+              >
+                Mod
+              </RetroButton>
+            </div>
+            <RetroButton
+              className="theme-toggle"
+              variant="neutral"
+              onClick={onToggleTheme}
+              aria-pressed={theme === 'night'}
+              aria-label={'Switch to ' + (theme === 'day' ? 'night' : 'day') + ' mode'}
             >
-              Student
-            </button>
-            <button
-              type="button"
-              onClick={() => onRoleChange('moderator')}
-              className={`rounded-md px-2 py-1 font-medium transition-colors ${
-                role === 'moderator'
-                  ? 'bg-indigo-600 text-white shadow-xs'
-                  : 'text-slate-500 hover:text-slate-800'
-              }`}
-            >
-              Mod
-            </button>
+              {theme === 'day' ? 'Night' : 'Day'} mode
+            </RetroButton>
           </div>
         </div>
       </header>
-
       <nav
         aria-label="Mobile navigation"
-        className="fixed inset-x-0 bottom-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur md:hidden"
+        className="mobile-nav"
+        style={{ '--tab-count': visibleItems.length } as CSSProperties}
       >
-        <div
-          className={`mx-auto grid max-w-md ${
-            visibleItems.length === 5 ? 'grid-cols-5' : 'grid-cols-4'
-          }`}
-        >
-          {visibleItems.map((item) => {
-            const isActive = activeTab === item.id;
-            return (
-              <a
-                key={item.id}
-                href={item.path}
-                aria-current={isActive ? 'page' : undefined}
-                onClick={(e) => {
-                  e.preventDefault();
-                  onNavigate(item.path);
-                }}
-                className={`flex min-w-0 flex-col items-center justify-center gap-0.5 px-1 py-2 text-[11px] font-medium transition-colors ${
-                  isActive ? 'text-indigo-600' : 'text-slate-500 hover:text-slate-900'
-                }`}
-              >
-                <TabIcon id={item.id} />
-                <span className="truncate">{item.label}</span>
-              </a>
-            );
-          })}
-        </div>
+        {links}
       </nav>
     </>
   );

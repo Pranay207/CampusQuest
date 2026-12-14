@@ -1,0 +1,118 @@
+{
+  "routes": [
+    {
+      "heading": "Explore Jhalwa & IIITA",
+      "page": 345,
+      "route": "/explore",
+      "theme": "day",
+      "width": 360
+    },
+    {
+      "heading": "Interactive Campus Map",
+      "page": 345,
+      "route": "/map",
+      "theme": "day",
+      "width": 360
+    },
+    {
+      "heading": "Campus & Jhalwa Eats",
+      "page": 345,
+      "route": "/eats",
+      "theme": "day",
+      "width": 360
+    },
+    {
+      "heading": "Explorer Profile",
+      "page": 360,
+      "route": "/profile",
+      "theme": "day",
+      "width": 360
+    },
+    {
+      "heading": "Moderator Console",
+      "page": 345,
+      "route": "/admin",
+      "theme": "day",
+      "width": 360
+    },
+    {
+      "heading": "Explore Jhalwa & IIITA",
+      "page": 345,
+      "route": "/explore",
+      "theme": "night",
+      "width": 360
+    },
+    {
+      "heading": "Interactive Campus Map",
+      "page": 345,
+      "route": "/map",
+      "theme": "night",
+      "width": 360
+    },
+    {
+      "heading": "Campus & Jhalwa Eats",
+      "page": 345,
+      "route": "/eats",
+      "theme": "night",
+      "width": 360
+    },
+    {
+      "heading": "Explorer Profile",
+      "page": 360,
+      "route": "/profile",
+      "theme": "night",
+      "width": 360
+    },
+    {
+      "heading": "Moderator Console",
+      "page": 345,
+      "route": "/admin",
+      "theme": "night",
+      "width": 360
+    }
+  ],
+  "themePersists": "night",
+  "studentGuard": {
+    "heading": "Explore Jhalwa & IIITA",
+    "route": "/explore"
+  },
+  "directRoleGuard": {
+    "heading": "Explore Jhalwa & IIITA",
+    "route": "/explore"
+  },
+  "contrast": [
+    {
+      "failures": [],
+      "fontsLoaded": true,
+      "minimum": 6.063046647038742,
+      "theme": "night"
+    },
+    {
+      "failures": [],
+      "fontsLoaded": true,
+      "minimum": 4.948020096396536,
+      "theme": "day"
+    }
+  ],
+  "navigation": {
+    "before": {
+      "heading": "Explore Jhalwa & IIITA",
+      "scrollY": 812
+    },
+    "after": {
+      "headerBottom": 134.6666717529297,
+      "heading": "Campus & Jhalwa Eats",
+      "headingTop": 199.9166717529297,
+      "scrollY": 0
+    },
+    "back": {
+      "url": "http://127.0.0.1:5187/eats",
+      "heading": "Campus & Jhalwa Eats"
+    },
+    "forward": {
+      "url": "http://127.0.0.1:5187/map",
+      "heading": "Interactive Campus Map"
+    },
+    "consoleErrors": []
+  }
+}

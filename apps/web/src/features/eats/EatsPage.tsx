@@ -1,28 +1,33 @@
+import RetroCard from '../../components/RetroCard';
+
 export default function EatsPage() {
   return (
-    <section className="space-y-4">
-      <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
-        <span className="inline-flex rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-700">
-          /eats
-        </span>
-        <h2 className="mt-2 text-2xl font-bold tracking-tight text-slate-900">
+    <section className="page-stack" aria-labelledby="eats-heading">
+      <RetroCard as="div" variant="warning">
+        <p className="eyebrow">03 / Refuel for the next quest</p>
+        <h2 id="eats-heading" className="page-heading">
           Campus &amp; Jhalwa Eats
         </h2>
-        <p className="mt-1 text-sm text-slate-600">
-          Canteens, late-night maggi points, and budget-friendly spots rated by students.
+        <p className="page-intro">
+          Good food, student budgets, and stories around a cup of chai. The student-powered
+          directory is coming soon.
         </p>
-      </div>
-
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-        {[
-          { name: 'Night Canteen', tag: 'Open Late • On Campus' },
-          { name: 'Jhalwa Food Lane', tag: 'Budget Picks • 5 min walk' },
-        ].map((spot) => (
-          <article key={spot.name} className="rounded-xl border border-slate-200 bg-white p-4">
-            <h3 className="text-sm font-semibold text-slate-900">{spot.name}</h3>
-            <p className="mt-1 text-xs text-slate-500">{spot.tag}</p>
-          </article>
-        ))}
+      </RetroCard>
+      <div className="panel-grid">
+        <RetroCard>
+          <h3>On-campus favorites</h3>
+          <p>
+            Canteens and familiar hangouts, all in one place. Menus, timings, and student reviews
+            will appear when the directory opens.
+          </p>
+        </RetroCard>
+        <RetroCard>
+          <h3>Beyond the main gate</h3>
+          <p>
+            Explore Jhalwa's food lanes and budget-friendly stops. Real listings and opening hours
+            are still being gathered.
+          </p>
+        </RetroCard>
       </div>
     </section>
   );
