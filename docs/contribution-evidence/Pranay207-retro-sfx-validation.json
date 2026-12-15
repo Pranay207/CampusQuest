@@ -1,0 +1,230 @@
+{
+  "submitted_head": "b0aad24d36a49a621f8ba98ba6d912d0b3fce361",
+  "audio": {
+    "source": "https://kenney.nl/assets/digital-audio",
+    "license": "CC0-1.0",
+    "files": [
+      {
+        "name": "ui-click",
+        "filename": "ui-click.ogg",
+        "path": "assets/audio/Pranay207/ui-click.ogg",
+        "description": "Short UI click",
+        "original_file": "Audio/tone1.ogg",
+        "source_sha256": "12c6a1955aad54cb04206b5e9985df4379ebc598a01b65070609e0b0a3b9b026",
+        "sha256": "ba01ba35710e4047ce709d703260f625a56ac1f271316f218250b44320ad95c6",
+        "bytes": 1536,
+        "duration_seconds": 0.1064,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.1,
+        "leading_silence_ms": 0.33,
+        "trailing_silence_ms": 0.21,
+        "clipped_samples": 0
+      },
+      {
+        "name": "menu-confirm",
+        "filename": "menu-confirm.ogg",
+        "path": "assets/audio/Pranay207/menu-confirm.ogg",
+        "description": "Two-tone menu confirmation",
+        "original_file": "Audio/twoTone1.ogg",
+        "source_sha256": "8732f14d6398407a8f1df77b986c2099cfd88f6583e1272cb60497cb2fe8da1d",
+        "sha256": "252f0294fc4351430c8d4d78a5c066079162e8bbdf0b0e244f33fd98241bd5ed",
+        "bytes": 3580,
+        "duration_seconds": 0.3659,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.06,
+        "leading_silence_ms": 0.02,
+        "trailing_silence_ms": 0.73,
+        "clipped_samples": 0
+      },
+      {
+        "name": "collect-coin",
+        "filename": "collect-coin.ogg",
+        "path": "assets/audio/Pranay207/collect-coin.ogg",
+        "description": "Bright pickup / coin cue",
+        "original_file": "Audio/pepSound1.ogg",
+        "source_sha256": "f2f44effce087e47683f0fea05a71002bd8dca78fb10bf93d9f0b38d49f9590e",
+        "sha256": "9a896a406a55ddb86c63ab4344a282b4eff713d0d0b2bb74b6b6dfbcd837941f",
+        "bytes": 3175,
+        "duration_seconds": 0.3121,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.0,
+        "leading_silence_ms": 0.4,
+        "trailing_silence_ms": 0.65,
+        "clipped_samples": 0
+      },
+      {
+        "name": "jump",
+        "filename": "jump.ogg",
+        "path": "assets/audio/Pranay207/jump.ogg",
+        "description": "Short rising jump cue",
+        "original_file": "Audio/phaseJump1.ogg",
+        "source_sha256": "c60069ed7108678dd6a1306404d168a93cc2575cda37b06add9dd6c4d46352a3",
+        "sha256": "a30082ba81b2ed252dcc31ebf6e256a202b9ccce01650157a156cfb1698c4372",
+        "bytes": 3324,
+        "duration_seconds": 0.3639,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.27,
+        "leading_silence_ms": 0.6,
+        "trailing_silence_ms": 0.0,
+        "clipped_samples": 0
+      },
+      {
+        "name": "power-up",
+        "filename": "power-up.ogg",
+        "path": "assets/audio/Pranay207/power-up.ogg",
+        "description": "Rising power-up effect",
+        "original_file": "Audio/powerUp1.ogg",
+        "source_sha256": "8c361b624b560c0bc30ea3063b71212bc30caebf425c9df2481c13b25561485c",
+        "sha256": "062302b726c683ce1e8e47549f5c6b144eab9291dde9f4ee5d2b5a6697470941",
+        "bytes": 12196,
+        "duration_seconds": 0.9581,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -5.76,
+        "leading_silence_ms": 0.12,
+        "trailing_silence_ms": 0.62,
+        "clipped_samples": 0
+      },
+      {
+        "name": "badge-unlock",
+        "filename": "badge-unlock.ogg",
+        "path": "assets/audio/Pranay207/badge-unlock.ogg",
+        "description": "Three-tone badge unlock cue",
+        "original_file": "Audio/threeTone1.ogg",
+        "source_sha256": "bdf21eb12e65507f091d074886fdac820e1ccae51d060caa168e5567acadb84b",
+        "sha256": "2a5b6f8ec87d10d126e53cdb19939f3f871490ba78cf8c95b742eadb2e656312",
+        "bytes": 5130,
+        "duration_seconds": 0.4952,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.01,
+        "leading_silence_ms": 0.6,
+        "trailing_silence_ms": 0.27,
+        "clipped_samples": 0
+      },
+      {
+        "name": "level-up",
+        "filename": "level-up.ogg",
+        "path": "assets/audio/Pranay207/level-up.ogg",
+        "description": "High rising level-up cue",
+        "original_file": "Audio/highUp.ogg",
+        "source_sha256": "cbc1c3c7ccf5d7903818144a4c3f5b2ed2385095792f29d8d7c76360ba4fa559",
+        "sha256": "373f61e0ee87eaa9344fb77660b3f28a22af718f7abf6f2e90ff7445cec26542",
+        "bytes": 3895,
+        "duration_seconds": 0.3728,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.01,
+        "leading_silence_ms": 0.04,
+        "trailing_silence_ms": 0.29,
+        "clipped_samples": 0
+      },
+      {
+        "name": "error-buzz",
+        "filename": "error-buzz.ogg",
+        "path": "assets/audio/Pranay207/error-buzz.ogg",
+        "description": "Low descending error cue",
+        "original_file": "Audio/lowDown.ogg",
+        "source_sha256": "e0215fcfd8b9d7877f74d5c46b239a13d7db0d25998da97b80404931ef9eef5d",
+        "sha256": "072beb099169e399f302c3e634e05dee0a1b3e721a88bb59786e3904c948dc46",
+        "bytes": 7548,
+        "duration_seconds": 0.584,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -5.86,
+        "leading_silence_ms": 0.42,
+        "trailing_silence_ms": 0.29,
+        "clipped_samples": 0
+      },
+      {
+        "name": "damage-hit",
+        "filename": "damage-hit.ogg",
+        "path": "assets/audio/Pranay207/damage-hit.ogg",
+        "description": "Brief zap for damage feedback",
+        "original_file": "Audio/zap1.ogg",
+        "source_sha256": "4e4bf11c671a4be0723022a7177f8e122329fa32a0c59555581f4193ed111585",
+        "sha256": "627e431829758145ebac175262690942a3595821e5acd1b5818296b22e249d68",
+        "bytes": 9836,
+        "duration_seconds": 0.8939,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.0,
+        "leading_silence_ms": 0.0,
+        "trailing_silence_ms": 0.77,
+        "clipped_samples": 0
+      },
+      {
+        "name": "portal-enter",
+        "filename": "portal-enter.ogg",
+        "path": "assets/audio/Pranay207/portal-enter.ogg",
+        "description": "Rising phaser for portal entry",
+        "original_file": "Audio/phaserUp1.ogg",
+        "source_sha256": "4423d459fc15fdd8593a4584d71e272ec2e5f8bdc11b759db623fc613ffd957c",
+        "sha256": "c4a5b6a8894bbaf29fd384eeda3ee830bd67e561d8d7cde7599262de19098676",
+        "bytes": 3890,
+        "duration_seconds": 0.3891,
+        "sample_rate": 48000,
+        "channels": 1,
+        "decoded_peak_dbfs": -6.01,
+        "leading_silence_ms": 0.12,
+        "trailing_silence_ms": 0.0,
+        "clipped_samples": 0
+      }
+    ],
+    "total_bytes": 54110,
+    "upstream_attribution_preserved": true,
+    "upstream_audio_files_unchanged": 0,
+    "audio_duplicate_hashes": 0
+  },
+  "browser": {
+    "url": "http://127.0.0.1:13294/",
+    "browser": "ChatGPT in-app browser",
+    "status": "PASS \u2014 all 10 effects played to completion.",
+    "allEnded": true,
+    "allMediaErrorsNull": true,
+    "allReadyState": 4,
+    "durations": [
+      0.1035,
+      0.3635,
+      0.3035,
+      0.3635,
+      0.9535,
+      0.4935,
+      0.3635,
+      0.5835,
+      0.8935,
+      0.3835
+    ],
+    "note": "First native player was resumed through its visible play control after the initial aggregate playback paused."
+  },
+  "checks": [
+    {
+      "check": "install",
+      "exit_code": 0
+    },
+    {
+      "check": "schema",
+      "exit_code": 0
+    },
+    {
+      "check": "lint",
+      "exit_code": 0
+    },
+    {
+      "check": "typecheck",
+      "exit_code": 0
+    },
+    {
+      "check": "test",
+      "exit_code": 0
+    },
+    {
+      "check": "build",
+      "exit_code": 0
+    }
+  ]
+}
