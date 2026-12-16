@@ -4,6 +4,7 @@
 @import 'tailwindcss';
 @import 'nes.css/css/nes-core.min.css' layer(nes);
 @import './styles/theme.css';
+@import './features/eats/eats.css';
 
 @layer components {
   .shell {
