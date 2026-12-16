@@ -1,0 +1,50 @@
+{
+  "desktop-list.jpg": {
+    "bytes": 84142,
+    "sha256": "48adb535e444b1777fa98da44687b27c928a2c8ca6222dd575e7708af38de9a5"
+  },
+  "desktop-detail.jpg": {
+    "bytes": 65629,
+    "sha256": "8a12c22b57cd2ccda73f2e746d3d133f989d44124a1618c95823cf4ed61147d1"
+  },
+  "mobile-list.jpg": {
+    "bytes": 39602,
+    "sha256": "b9317cb43c52a3df88322d9ae6c95e757de6f5fbb19511e7b3a6160015099820"
+  },
+  "mobile-detail.jpg": {
+    "bytes": 34982,
+    "sha256": "b016fe984d9755e2704694b8433eb8275ce457ed41f969cf2ab2f4f086b946c7"
+  },
+  "mobile-hours-menu.jpg": {
+    "bytes": 27253,
+    "sha256": "ee36c027b612428494f446660af2bd0f1876792a954e25e0715aa685e835f44e"
+  },
+  "mobile-night-list.jpg": {
+    "bytes": 37364,
+    "sha256": "f04027f823b485fa1b42c40fb46ec26c538ed757f3376e1744ccd88781266163"
+  },
+  "lint.log": {
+    "bytes": 48,
+    "sha256": "05a8a1b36225b6787ad92c69498ce5b38c16217398afd99413489d8d1851dfdc"
+  },
+  "typecheck.log": {
+    "bytes": 283,
+    "sha256": "00b85f1f804c1bda6f387e6ca8022ca31ffa6bf2d6ad3244b86e4a62f0060a85"
+  },
+  "test.log": {
+    "bytes": 9849,
+    "sha256": "9636471dde5e38282a4233f626362b7d69c101dcd829c371535219e78808299d"
+  },
+  "build.log": {
+    "bytes": 1486,
+    "sha256": "3a866c95645e48a0575bfc646b1afa6a133ec10135c4dd55a4f3e56f01512701"
+  },
+  "db-validate.log": {
+    "bytes": 487,
+    "sha256": "8f2ab31cfc21af8e4a0f9d5cff198705b425048c1cb8248b213c8e102730fc49"
+  },
+  "browser-checks.json": {
+    "bytes": 4842,
+    "sha256": "3140cdd84ffe23a96ff561735d8418b4e151082f1d20b604cceb65bc1ee18e83"
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "url": "http://127.0.0.1:5186/eats",
+  "checks": [
+    {
+      "name": "Forward and reverse Tab remain inside modal",
+      "pass": true
+    },
+    {
+      "name": "Escape closes and returns focus",
+      "result": {
+        "bodyUnlocked": true,
+        "closed": true,
+        "focus": "BH-1 Nescafe & Night Canteen \u2014 view details"
+      }
+    },
+    {
+      "name": "All seven details match the selected card, show seven days and four disabled placeholders, without overflow",
+      "results": [
+        {
+          "name": "IIITA Central Library (Night Reading Room)",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "IIITA Central Library (Night Reading Room)",
+          "pass": true
+        },
+        {
+          "name": "BH-1 Nescafe & Night Canteen",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "BH-1 Nescafe & Night Canteen",
+          "pass": true
+        },
+        {
+          "name": "Jhalwa Chauraha Chai & Samosa Corner",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "Jhalwa Chauraha Chai & Samosa Corner",
+          "pass": true
+        },
+        {
+          "name": "Saraswati Gate Medical & Essentials",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "Saraswati Gate Medical & Essentials",
+          "pass": true
+        },
+        {
+          "name": "Muktaangan Open Air Theatre",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "Muktaangan Open Air Theatre",
+          "pass": true
+        },
+        {
+          "name": "Lecture Hall Complex (CC-1 / CC-2)",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "Lecture Hall Complex (CC-1 / CC-2)",
+          "pass": true
+        },
+        {
+          "name": "IIITA Health Centre & Ambulance Bay",
+          "days": 7,
+          "disabledActions": 4,
+          "overflow": false,
+          "title": "IIITA Health Centre & Ambulance Bay",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "Category, menu search, empty state and clear filters",
+      "result": {
+        "foodCount": 2,
+        "menuCount": 1,
+        "emptyVisible": true,
+        "resetCount": 7
+      },
+      "pass": true
+    },
+    {
+      "name": "Backdrop tap closes the detail sheet",
+      "pass": true
+    },
+    {
+      "name": "390px mobile list",
+      "result": {
+        "cardCount": 7,
+        "height": 700,
+        "overflow": false,
+        "scrollWidth": 375,
+        "width": 390
+      },
+      "pass": true
+    },
+    {
+      "name": "390px mobile detail",
+      "result": {
+        "focusedClose": true,
+        "sheetScrollWidth": 356,
+        "sheetWidth": 356,
+        "viewportOverflow": false,
+        "width": 390
+      },
+      "pass": true
+    },
+    {
+      "name": "Existing day/night switch styles the directory",
+      "result": {
+        "overflow": false,
+        "theme": "night"
+      },
+      "pass": true
+    },
+    {
+      "name": "Narrow phone, tablet and large desktop have no horizontal overflow",
+      "results": [
+        {
+          "requestedWidth": 320,
+          "list": {
+            "cards": 7,
+            "pageWidth": 305,
+            "viewport": 320
+          },
+          "sheet": {
+            "left": 16,
+            "right": 320,
+            "scrollWidth": 286,
+            "viewport": 320,
+            "width": 286
+          },
+          "pass": true
+        },
+        {
+          "requestedWidth": 768,
+          "list": {
+            "cards": 7,
+            "pageWidth": 753,
+            "viewport": 768
+          },
+          "sheet": {
+            "left": 160,
+            "right": 768,
+            "scrollWidth": 590,
+            "viewport": 768,
+            "width": 590
+          },
+          "pass": true
+        },
+        {
+          "requestedWidth": 1280,
+          "list": {
+            "cards": 7,
+            "pageWidth": 1265,
+            "viewport": 1280
+          },
+          "sheet": {
+            "left": 672,
+            "right": 1280,
+            "scrollWidth": 590,
+            "viewport": 1280,
+            "width": 590
+          },
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "Final desktop list and console",
+      "result": {
+        "cards": 7,
+        "height": 700,
+        "scrollWidth": 1009,
+        "theme": "day",
+        "width": 1024
+      },
+      "consoleErrors": [],
+      "pass": true
+    }
+  ],
+  "evidencePreference": "Reduced motion enabled for static screenshots; no page content was altered.",
+  "implementation": "80a0d65fbaab4e792f5dcd7475551967bde3cbeb",
+  "baseline": "d32c085e1d717bba53afa193d8e41ace6b627db7"
+}
