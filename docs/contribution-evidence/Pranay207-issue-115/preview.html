@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusQuest #115 · map preview</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #182822; color: #faf5e3; font: 14px/1.5 system-ui, sans-serif; }
+  header, main { max-width: 1120px; margin: auto; }
+  header { padding: 16px 0 12px; }
+  h1 { margin: 0; font-size: 22px; }
+  p { margin: 6px 0 14px; }
+  header p { margin: 2px 0 0; color: #bfcec1; font-size: 12px; }
+  main { display: grid; grid-template-columns: minmax(0, 800px) 260px; gap: 20px; }
+  #game { width: 100%; aspect-ratio: 1.4; overflow: hidden; background: #86bf68; border: 1px solid #425c4d; }
+  canvas { display: block; width: 100% !important; height: auto !important; image-rendering: pixelated; }
+  aside { padding: 14px 16px; background: #233b30; border: 1px solid #425c4d; }
+  h2 { font-size: 14px; margin: 0 0 8px; color: #f0cc74; }
+  button { padding: 9px 12px; width: 100%; color: #19241d; background: #efcf80; border: 0; border-radius: 3px; font: inherit; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; }
+  label { display: block; margin: 12px 0; }
+  #position { display: block; font: 12px/1.6 monospace; color: #d1decf; margin: 14px 0; }
+  #results { margin-top: 10px; padding-left: 18px; font-size: 12px; }
+  .pass { color: #a4edb7; } .fail { color: #ffb4aa; }
+  #report { margin-top: 16px; font: 11px/1.5 monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+  @media(max-width:1160px) { body { padding: 0 20px 20px; } }
+  @media(max-width:900px) { main { grid-template-columns: 1fr; } }
+</style>
+<header><h1>CampusQuest · IIITA starter campus</h1><p>56 × 40 tiles · 16px art · isolated Phaser 3.90.0 preview of the submitted map</p></header>
+<main>
+  <div id="game" tabindex="0" aria-label="Playable campus tilemap"></div>
+  <aside>
+    <h2>MAIN GATE → CAMPUS</h2>
+    <p>A planted approach leads to Admin, the CC-3 courtyard and the hostel courtyard.</p>
+    <p>Click the map and use the arrow keys. The pink square is a 12 × 12 physics body.</p>
+    <label><input id="overlay" type="checkbox"> Show collision overlay</label>
+    <button id="run" disabled>Run physics checks</button>
+    <output id="position">Loading exported map…</output>
+    <ol id="results"></ol>
+    <details><summary>Verification output</summary><pre id="report">Not run.</pre></details>
+    <p style="font-size:11px;color:#bfcec1;margin-top:18px">Tiles: Kenney Tiny Town 1.1, CC0. Stylized layout; landmark positions are not a surveyed campus plan. This preview is separate from the CampusQuest app.</p>
+  </aside>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js" integrity="sha384-AvQiDMZAVLda3VtAoU5MCfBz8pzXhteb2CiUJeKBmPlWzpXj1uJ96Km11+YuFNu/" crossorigin="anonymous"></script>
+<script>
+const runButton = document.querySelector('#run');
+const results = document.querySelector('#results');
+const report = document.querySelector('#report');
+let currentScene;
+class CampusPreview extends Phaser.Scene {
+  preload() {
+    this.load.image('starter-tileset','../../../assets/tiles/starter-tileset.png');
+    this.load.tilemapTiledJSON('campus','../../../assets/tiles/campus-starter.json');
+    this.load.on('loaderror', file => { report.textContent = 'LOAD ERROR: '+file.src; });
+  }
+  create() {
+    currentScene = this;
+    this.map = this.make.tilemap({key:'campus'});
+    const tiles = this.map.addTilesetImage('starter-tileset','starter-tileset');
+    for (const name of ['ground','structures','details']) this.map.createLayer(name,tiles,0,0);
+    this.walls = this.map.createLayer('collisions',tiles,0,0).setCollisionByExclusion([-1]).setVisible(false);
+    for (const obj of this.map.getObjectLayer('labels').objects) {
+      this.add.text(obj.x,obj.y+2,obj.text.text,{fontFamily:'sans-serif',fontSize:'11px',fontStyle:'bold',color:obj.text.color,fixedWidth:obj.width,align:'center'});
+    }
+    const spawn = this.map.getObjectLayer('landmarks').objects.find(o=>o.name==='player-spawn');
+    this.player = this.add.rectangle(spawn.x,spawn.y,12,12,0xd84684).setStrokeStyle(1,0xfff5df);
+    this.physics.add.existing(this.player);
+    this.player.body.setCollideWorldBounds(true);
+    this.physics.world.setBounds(0,0,this.map.widthInPixels,this.map.heightInPixels);
+    this.collider = this.physics.add.collider(this.player,this.walls);
+    this.keys = this.input.keyboard.createCursorKeys();
+    this.overlay = this.add.graphics({fillStyle:{color:0xd33462,alpha:.38}}).setVisible(false);
+    this.walls.forEachTile(tile => { if (tile.index !== -1) this.overlay.fillRect(tile.pixelX,tile.pixelY,16,16); });
+    document.querySelector('#overlay').onchange = event => this.overlay.setVisible(event.target.checked);
+    runButton.disabled = false;
+    runButton.onclick = () => this.runChecks();
+  }
+  update() {
+    if (!this.player) return;
+    if (this.running) this.player.body.setVelocity(this.driveVelocity?.x||0,this.driveVelocity?.y||0);
+    else {
+      const x=(this.keys.right.isDown?1:0)-(this.keys.left.isDown?1:0);
+      const y=(this.keys.down.isDown?1:0)-(this.keys.up.isDown?1:0);
+      this.player.body.setVelocity(x*90,y*90);
+      if(x&&y) this.player.body.velocity.normalize().scale(90);
+    }
+    const b=this.player.body;
+    document.querySelector('#position').textContent=`Player: ${this.player.x.toFixed(1)}, ${this.player.y.toFixed(1)}\nBlocked: ${Object.entries(b.blocked).filter(([key,v])=>key!=='none'&&v).map(([key])=>key).join(', ')||'none'}`;
+  }
+  async drive(x,y,vx,vy,stepLimit=60) {
+    this.player.body.reset(x,y);
+    let steps=0;
+    const observe=()=>steps++;
+    this.physics.world.on('worldstep',observe);
+    // Advance the actual engine deterministically, independent of tab rAF timing.
+    for(let i=0;i<stepLimit;i++) {
+      this.player.body.setVelocity(vx,vy);
+      this.physics.world.singleStep();
+    }
+    this.physics.world.off('worldstep',observe);
+    const b=this.player.body;
+    const observation={x:+this.player.x.toFixed(2),y:+this.player.y.toFixed(2),blocked:{...b.blocked},physicsSteps:steps};
+    this.player.body.setVelocity(0,0);
+    return observation;
+  }
+  async runChecks() {
+    if(this.running) return;
+    this.running=true; runButton.disabled=true; results.replaceChildren();
+    const records=[];
+    const check=async(name,x,y,vx,vy,expect,steps=60) => {
+      const observed=await this.drive(x,y,vx,vy,steps);
+      const passed=expect(observed);
+      records.push({name,passed,start:{x,y},velocity:{x:vx,y:vy},observed});
+      const row=document.createElement('li'); row.className=passed?'pass':'fail'; row.textContent=(passed?'PASS ':'FAIL ')+name; results.append(row);
+    };
+    await check('Main Gate remains open',440,616,0,-90,o=>o.y<550&&!o.blocked.up);
+    await check('Admin wall blocks entry',440,224,0,-90,o=>Math.abs(o.y-198)<.5&&o.blocked.up);
+    await check('CC-3 courtyard reaches wall',248,392,0,-90,o=>Math.abs(o.y-358)<.5&&o.blocked.up);
+    await check('Hostel courtyard reaches wall',680,392,0,-90,o=>Math.abs(o.y-358)<.5&&o.blocked.up);
+    await check('Perimeter fence blocks entry',120,608,0,-90,o=>Math.abs(o.y-582)<.5&&o.blocked.up);
+    await check('Tree blocks movement',376,312,0,-90,o=>Math.abs(o.y-294)<.5&&o.blocked.up);
+    await check('Full boulevard lane stays clear',408,400,0,-90,o=>o.y<266&&!o.blocked.up,120);
+    this.collider.active=false;
+    await check('Control: no mask permits entry',440,224,0,-90,o=>o.y<192&&!o.blocked.up);
+    this.collider.active=true;
+    this.player.body.reset(440,616);
+    this.running=false;
+    const output={phaser:Phaser.VERSION,timing:'Phaser.World.singleStep at configured 60 Hz; independent of browser animation timing',map:{width:this.map.width,height:this.map.height,tileWidth:this.map.tileWidth,tileHeight:this.map.tileHeight},parsedTileLayers:this.map.layers.map(layer=>layer.name),passed:records.filter(r=>r.passed).length,total:records.length,checks:records};
+    report.textContent=JSON.stringify(output,null,2);
+    runButton.disabled=false;
+    runButton.textContent=`Run again (${output.passed}/${output.total} passed)`;
+  }
+}
+new Phaser.Game({type:Phaser.CANVAS,parent:'game',width:896,height:640,pixelArt:true,backgroundColor:'#86bf68',audio:{noAudio:true},physics:{default:'arcade',arcade:{gravity:{y:0},fps:60}},scene:CampusPreview});
+</script>
+</html>

@@ -1,0 +1,212 @@
+{
+  "phaser": "3.90.0",
+  "timing": "Phaser.World.singleStep at configured 60 Hz; independent of browser animation timing",
+  "map": {
+    "width": 56,
+    "height": 40,
+    "tileWidth": 16,
+    "tileHeight": 16
+  },
+  "parsedTileLayers": [
+    "ground",
+    "structures",
+    "details",
+    "collisions"
+  ],
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "Main Gate remains open",
+      "passed": true,
+      "start": {
+        "x": 440,
+        "y": 616
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 440,
+        "y": 526,
+        "blocked": {
+          "none": true,
+          "up": false,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "Admin wall blocks entry",
+      "passed": true,
+      "start": {
+        "x": 440,
+        "y": 224
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 440,
+        "y": 198,
+        "blocked": {
+          "none": false,
+          "up": true,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "CC-3 courtyard reaches wall",
+      "passed": true,
+      "start": {
+        "x": 248,
+        "y": 392
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 248,
+        "y": 358,
+        "blocked": {
+          "none": false,
+          "up": true,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "Hostel courtyard reaches wall",
+      "passed": true,
+      "start": {
+        "x": 680,
+        "y": 392
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 680,
+        "y": 358,
+        "blocked": {
+          "none": false,
+          "up": true,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "Perimeter fence blocks entry",
+      "passed": true,
+      "start": {
+        "x": 120,
+        "y": 608
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 120,
+        "y": 582,
+        "blocked": {
+          "none": false,
+          "up": true,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "Tree blocks movement",
+      "passed": true,
+      "start": {
+        "x": 376,
+        "y": 312
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 376,
+        "y": 294,
+        "blocked": {
+          "none": false,
+          "up": true,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    },
+    {
+      "name": "Full boulevard lane stays clear",
+      "passed": true,
+      "start": {
+        "x": 408,
+        "y": 400
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 408,
+        "y": 220,
+        "blocked": {
+          "none": true,
+          "up": false,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 120
+      }
+    },
+    {
+      "name": "Control: no mask permits entry",
+      "passed": true,
+      "start": {
+        "x": 440,
+        "y": 224
+      },
+      "velocity": {
+        "x": 0,
+        "y": -90
+      },
+      "observed": {
+        "x": 440,
+        "y": 134,
+        "blocked": {
+          "none": true,
+          "up": false,
+          "down": false,
+          "left": false,
+          "right": false
+        },
+        "physicsSteps": 60
+      }
+    }
+  ]
+}

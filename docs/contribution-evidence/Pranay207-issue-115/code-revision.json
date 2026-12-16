@@ -1,0 +1,24 @@
+{
+  "base": "d32c085e1d717bba53afa193d8e41ace6b627db7",
+  "head": "5c59b6c34ab4774c2842ce6f5b433fa4b679b78b",
+  "branch": "codex/issue-115-starter-map",
+  "files": [
+    {
+      "path": "assets/ATTRIBUTION.md",
+      "sha256": "bd43830bac0f9198202cb1814f25eb143cd99f8af4718147e23ca350916942d0"
+    },
+    {
+      "path": "assets/tiles/campus-starter.json",
+      "sha256": "48f4defdc928a8beec7f66622f2e99e462d34c626dc3d4dd4d27dab275cccd1f"
+    },
+    {
+      "path": "assets/tiles/starter-tileset.LICENSE.txt",
+      "sha256": "c483c167cc3bdfe17c15f957ff847d409f64d81b410b28783636cf3b2b7814c5"
+    },
+    {
+      "path": "assets/tiles/starter-tileset.png",
+      "sha256": "3a54d99ecde790d4fdea207a3644cf130fc56fa838f1beb1507c185a95b8e902"
+    }
+  ],
+  "working_tree_clean": true
+}

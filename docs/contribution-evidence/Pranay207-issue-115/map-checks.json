@@ -1,0 +1,61 @@
+{
+  "tiled": "1.12.2",
+  "commands": [
+    {
+      "command": [
+        "$TILED\\tiled.exe",
+        "--export-map",
+        "tmx",
+        "$CHECKOUT\\assets\\tiles\\campus-starter.json",
+        "$CHECKOUT\\assets\\tiles\\campus-starter.authoring.tmx"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$TILED\\tiled.exe",
+        "--export-map",
+        "json",
+        "$CHECKOUT\\assets\\tiles\\campus-starter.authoring.tmx",
+        "$CHECKOUT\\assets\\tiles\\campus-starter.json"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "$TILED\\tmxrasterizer.exe",
+        "$CHECKOUT\\assets\\tiles\\campus-starter.json",
+        "$EVIDENCE\\campus115-preview\\campus-map.png"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "roundtrip_preserved_tile_layers": true,
+  "map": [
+    56,
+    40,
+    16,
+    16
+  ],
+  "gid_range_valid": true,
+  "solid_tiles": 500,
+  "reachable_landmarks": [
+    "player-spawn",
+    "main-gate",
+    "admin-entrance",
+    "cc3-entrance",
+    "hostel-entrance"
+  ],
+  "reachable_walkable_tiles": 1740,
+  "building_footprints_solid": true,
+  "gate_opening_clear": true,
+  "image_path_relative": true,
+  "tileset_byte_identical": true,
+  "map_sha256": "48f4defdc928a8beec7f66622f2e99e462d34c626dc3d4dd4d27dab275cccd1f"
+}
