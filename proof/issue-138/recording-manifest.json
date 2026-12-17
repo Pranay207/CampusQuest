@@ -1,0 +1,307 @@
+{
+  "component_commit": "e39447f2332710d8965fcc35431c873b4275a645",
+  "source": "Actual browser screenshots from the local isolated component fixture",
+  "viewport": [
+    1280,
+    720
+  ],
+  "fixture_typing_delay_ms": 95,
+  "default_component_typing_delay_ms": 28,
+  "editing": "Idle gaps shortened; GIF palette quantized from the captured frames.",
+  "frames": [
+    {
+      "name": "desktop-00.jpg",
+      "at": 1797490464502,
+      "step": "Preview",
+      "sha256": "e0afcda290203e2d711223829e703cb895d8f33bf06369261f19ba967efe56f7",
+      "gif_duration_ms": 700
+    },
+    {
+      "name": "desktop-01.jpg",
+      "at": 1797490465206,
+      "step": "Typewriter first line",
+      "sha256": "5b20e1534a1b6f8c60a1bcfa2a58888e3d73d9058356c15ee080812982cf18fc",
+      "gif_duration_ms": 310
+    },
+    {
+      "name": "desktop-02.jpg",
+      "at": 1797490465520,
+      "step": "Typewriter first line",
+      "sha256": "a344cc963349fb6ed91d7aafff8727994a4e98e6a76bad3a45e32a7dc46cbfa4",
+      "gif_duration_ms": 170
+    },
+    {
+      "name": "desktop-03.jpg",
+      "at": 1797490465687,
+      "step": "Typewriter first line",
+      "sha256": "43cbb8d54e1f86341473e8ddf8e15e4952ac009ed3b09311284411a5e5f54d3e",
+      "gif_duration_ms": 190
+    },
+    {
+      "name": "desktop-04.jpg",
+      "at": 1797490465877,
+      "step": "Typewriter first line",
+      "sha256": "1d1e88fd9431ca2be24919c610260909c77dc6d913f7f88ec1f6c2ccd976abd7",
+      "gif_duration_ms": 210
+    },
+    {
+      "name": "desktop-05.jpg",
+      "at": 1797490466090,
+      "step": "Typewriter first line",
+      "sha256": "b261810b13d8df4f05bf0a91779617637d408ee06315b27061d9e3ae9d683b55",
+      "gif_duration_ms": 210
+    },
+    {
+      "name": "desktop-06.jpg",
+      "at": 1797490466300,
+      "step": "Typewriter first line",
+      "sha256": "9a1c754d859e8778653dfee949688d2cd40d9bfab3f0d0ebe41706c6f6638f78",
+      "gif_duration_ms": 250
+    },
+    {
+      "name": "desktop-07.jpg",
+      "at": 1797490466551,
+      "step": "Typewriter first line",
+      "sha256": "5dc9d6fa74a7cd1a35e011e194f5977427ddb1c40191065ef2bfed5d779c288f",
+      "gif_duration_ms": 210
+    },
+    {
+      "name": "desktop-08.jpg",
+      "at": 1797490466765,
+      "step": "Typewriter first line",
+      "sha256": "693be6af1f346c5d34685ee93093f82238360a0a1158200f620f99894a173086",
+      "gif_duration_ms": 280
+    },
+    {
+      "name": "desktop-09.jpg",
+      "at": 1797490467046,
+      "step": "Typewriter first line",
+      "sha256": "1443312cf3bb4a669066da577a813320f31a4101a70ad0d0612e22a4655d5969",
+      "gif_duration_ms": 210
+    },
+    {
+      "name": "desktop-10.jpg",
+      "at": 1797490467259,
+      "step": "Typewriter first line",
+      "sha256": "fbd67f6b95b5f3311ba3bf8bd04d6d80e290f0592ca90007e686dfdd7965c08b",
+      "gif_duration_ms": 180
+    },
+    {
+      "name": "desktop-11.jpg",
+      "at": 1797490467438,
+      "step": "Typewriter first line",
+      "sha256": "42ff01079e434f91f37ac0ad0ba730b28407f2c828eb1c1041d3cce9bb348333",
+      "gif_duration_ms": 270
+    },
+    {
+      "name": "desktop-12.jpg",
+      "at": 1797490467710,
+      "step": "Typewriter first line",
+      "sha256": "41bafc39e2e9643c5defd77c1ef80069b4e09c1f84210f3e414a5ae3deff9431",
+      "gif_duration_ms": 330
+    },
+    {
+      "name": "desktop-13.jpg",
+      "at": 1797490468039,
+      "step": "Typewriter first line",
+      "sha256": "9a52387af84c1daaa9962ff2c4aca683c27848184fdf8c053dbe83d1e0d82095",
+      "gif_duration_ms": 280
+    },
+    {
+      "name": "desktop-14.jpg",
+      "at": 1797490468322,
+      "step": "Typewriter first line",
+      "sha256": "4ead881041147c5640443c0b49954e938298f6063234764539d61851bc019495",
+      "gif_duration_ms": 290
+    },
+    {
+      "name": "desktop-15.jpg",
+      "at": 1797490468609,
+      "step": "Typewriter first line",
+      "sha256": "39de70043fb093fd6ebaaba4db13c240ca2c3a3088b1439744a830fc505e60ee",
+      "gif_duration_ms": 240
+    },
+    {
+      "name": "desktop-16.jpg",
+      "at": 1797490468848,
+      "step": "Typewriter first line",
+      "sha256": "14069d40eb3e1858aaf7d1722a6d5e450cf1b5a3c0d2b24e763d03f469996ce5",
+      "gif_duration_ms": 350
+    },
+    {
+      "name": "desktop-17.jpg",
+      "at": 1797490469489,
+      "step": "Space reveals first line",
+      "sha256": "19cc1ae799a5b081082b831138736784de96bf15d928d32a0169ac44a1fc887d",
+      "gif_duration_ms": 650
+    },
+    {
+      "name": "desktop-18.jpg",
+      "at": 1797490477271,
+      "step": "Typewriter second line",
+      "sha256": "38216e6452be4f97a8b104670ca3f5cc1bd7fb832a7121f865db2962012dd6b0",
+      "gif_duration_ms": 310
+    },
+    {
+      "name": "desktop-19.jpg",
+      "at": 1797490477582,
+      "step": "Typewriter second line",
+      "sha256": "43f9b374bb7d26140987a2cbf9245f7473d4a9e8f51e4c07bbe9f61d634c0e73",
+      "gif_duration_ms": 300
+    },
+    {
+      "name": "desktop-20.jpg",
+      "at": 1797490477880,
+      "step": "Typewriter second line",
+      "sha256": "c5d90d582e5c57355c15308f85eaf2613945a115eca8de0ee09896a07ae668d6",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-21.jpg",
+      "at": 1797490478145,
+      "step": "Typewriter second line",
+      "sha256": "b3590e9b3e32599c3b72f91be1cca8ff3f8a09ce20098668968994e182d8608e",
+      "gif_duration_ms": 220
+    },
+    {
+      "name": "desktop-22.jpg",
+      "at": 1797490478366,
+      "step": "Typewriter second line",
+      "sha256": "437651e86654725cf90fc8c71bb89d375e4701c61783aca5100e7041777ed61c",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-23.jpg",
+      "at": 1797490478621,
+      "step": "Typewriter second line",
+      "sha256": "e537a897b1b53d164a2b2194943cb618364f8daa230bef8b7c914af2da765460",
+      "gif_duration_ms": 270
+    },
+    {
+      "name": "desktop-24.jpg",
+      "at": 1797490478893,
+      "step": "Typewriter second line",
+      "sha256": "beea9070299229bf178b6dd7de82fbcaf0ad1242ad57ab684dc557dc7d842359",
+      "gif_duration_ms": 270
+    },
+    {
+      "name": "desktop-25.jpg",
+      "at": 1797490479162,
+      "step": "Typewriter second line",
+      "sha256": "7dcdb6c659de1acbfea1e0cbfde829eeb0d0922b1e66974d8cd5e80c995f390d",
+      "gif_duration_ms": 210
+    },
+    {
+      "name": "desktop-26.jpg",
+      "at": 1797490479373,
+      "step": "Typewriter second line",
+      "sha256": "0f5498ae7f9b9207311195bbec1e882a1d95d1a8b6f6c6b9edc235bcbd3e14fc",
+      "gif_duration_ms": 280
+    },
+    {
+      "name": "desktop-27.jpg",
+      "at": 1797490479652,
+      "step": "Typewriter second line",
+      "sha256": "83fa7ced12c17e059879da26c361a0c51a6590ad14817d16949ecdbe6d0ecb07",
+      "gif_duration_ms": 350
+    },
+    {
+      "name": "desktop-28.jpg",
+      "at": 1797490480257,
+      "step": "Final line with replies and quick links",
+      "sha256": "681d9f141578a98adba3c1405dea404a2c1f153f87ce6d858f69e917c89e9703",
+      "gif_duration_ms": 1100
+    },
+    {
+      "name": "desktop-29.jpg",
+      "at": 1797490480822,
+      "step": "Keyboard focus on first reply",
+      "sha256": "340a97bb2ed1b8add47e53059e65032ace7d4c57618939d73d86e6c5856837b9",
+      "gif_duration_ms": 650
+    },
+    {
+      "name": "desktop-30.jpg",
+      "at": 1797490486814,
+      "step": "Selected reply starts a new branch",
+      "sha256": "e3644c79d1cc38ce569db287a865df3ca5bbf5c96323791f593a185cdac0fd6f",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-31.jpg",
+      "at": 1797490487074,
+      "step": "Selected reply starts a new branch",
+      "sha256": "b6c10f9d0e5266103e95eb6d5795890b7b37e7949fd47af3febe1277c25e929b",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-32.jpg",
+      "at": 1797490487335,
+      "step": "Selected reply starts a new branch",
+      "sha256": "cc7c92c03876bd69b5ddece722a00286fdbdd1fade78d1d4dc49270aebc23a51",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-33.jpg",
+      "at": 1797490487597,
+      "step": "Selected reply starts a new branch",
+      "sha256": "899a490d9bc85b27f267c8e57dcfa7bc209e989f7e84a6776ed5b38667f5b0b4",
+      "gif_duration_ms": 300
+    },
+    {
+      "name": "desktop-34.jpg",
+      "at": 1797490487895,
+      "step": "Selected reply starts a new branch",
+      "sha256": "69037e512a6c36e4c210c19bf64348bb53b3697ec660edb62d62ef6be4e9d299",
+      "gif_duration_ms": 220
+    },
+    {
+      "name": "desktop-35.jpg",
+      "at": 1797490488110,
+      "step": "Selected reply starts a new branch",
+      "sha256": "fb4839de3e5788ae636245baeedf3c9157e6ee6af2c463d64c87581a539a9372",
+      "gif_duration_ms": 180
+    },
+    {
+      "name": "desktop-36.jpg",
+      "at": 1797490488291,
+      "step": "Selected reply starts a new branch",
+      "sha256": "071fa7ad03c009a7574e034b1f13de1049182e2819f51795b9300ec1a0e0197f",
+      "gif_duration_ms": 220
+    },
+    {
+      "name": "desktop-37.jpg",
+      "at": 1797490488506,
+      "step": "Selected reply starts a new branch",
+      "sha256": "74179462264fd41b6a11c22f9bf5d82eb7fb745bbcf855ebc95816b588944e74",
+      "gif_duration_ms": 280
+    },
+    {
+      "name": "desktop-38.jpg",
+      "at": 1797490488785,
+      "step": "Selected reply starts a new branch",
+      "sha256": "1419e1a29c2a2c4ac8d634e84a59b4f1e9bd536658e858066c3bd05ba5e273ae",
+      "gif_duration_ms": 260
+    },
+    {
+      "name": "desktop-39.jpg",
+      "at": 1797490489045,
+      "step": "Selected reply starts a new branch",
+      "sha256": "4c92aada5e1664c043d0a426a0391469c259e6765888cfcf737cdd607960c657",
+      "gif_duration_ms": 350
+    },
+    {
+      "name": "desktop-40.jpg",
+      "at": 1797490489652,
+      "step": "Selected branch revealed",
+      "sha256": "43945def17d5d749b253afe2acfa4dc1e9fd558fe6b0d2b504bd6a748a3569f4",
+      "gif_duration_ms": 1200
+    },
+    {
+      "name": "desktop-41.jpg",
+      "at": 1797490490131,
+      "step": "Escape closes and restores opener focus",
+      "sha256": "23120d8cf80180d3b62cdaf0f4280baa927fd487faa081da61693b31dffe8423",
+      "gif_duration_ms": 800
+    }
+  ]
+}

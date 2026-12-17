@@ -1,0 +1,39 @@
+{
+  "component_commit": "e39447f2332710d8965fcc35431c873b4275a645",
+  "local_checks": {
+    "pnpm lint": "passed",
+    "pnpm typecheck": "passed",
+    "pnpm test": "passed",
+    "pnpm build": "passed",
+    "targeted Prettier check": "passed",
+    "git diff --check": "passed"
+  },
+  "test_counts": {
+    "shared": 68,
+    "api": 26,
+    "web": 37,
+    "total": 131,
+    "new_dialogue_tests": 20
+  },
+  "browser_viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      375,
+      812
+    ],
+    [
+      320,
+      568
+    ]
+  ],
+  "browser_console_errors": 0,
+  "recording": {
+    "frames": 42,
+    "duration_ms": 14400,
+    "fixture_typing_delay_ms": 95,
+    "component_default_typing_delay_ms": 28
+  }
+}

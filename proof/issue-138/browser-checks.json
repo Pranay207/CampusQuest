@@ -1,0 +1,73 @@
+[
+  {
+    "step": "375 long text before scrolling",
+    "dialog": {
+      "bottom": 804,
+      "clientHeight": 775,
+      "clientWidth": 354,
+      "scrollHeight": 874,
+      "scrollTop": 0,
+      "scrollWidth": 354
+    },
+    "documentWidth": 375,
+    "focus": "CONVERSATIONCampus guide\u00d7Bring your curiosity. The campus map helps you explore ",
+    "viewport": [
+      375,
+      812
+    ]
+  },
+  {
+    "step": "375 long text after End",
+    "dialog": {
+      "bottom": 804,
+      "clientHeight": 775,
+      "clientWidth": 354,
+      "scrollHeight": 874,
+      "scrollTop": 31.33333396911621,
+      "scrollWidth": 354
+    },
+    "documentWidth": 375,
+    "focus": "CONVERSATIONCampus guide\u00d7Bring your curiosity. The campus map helps you explore ",
+    "viewport": [
+      375,
+      812
+    ]
+  },
+  {
+    "step": "320 long text after End",
+    "dialog": {
+      "bottom": 560,
+      "clientHeight": 531,
+      "clientWidth": 283,
+      "scrollHeight": 1002,
+      "scrollTop": 99.33333587646484,
+      "scrollWidth": 283
+    },
+    "documentWidth": 320,
+    "focus": "CONVERSATIONCampus guide\u00d7Bring your curiosity. The campus map helps you explore ",
+    "viewport": [
+      320,
+      568
+    ]
+  },
+  {
+    "step": "320 keyboard scrolls last action into view",
+    "dialog": {
+      "clientHeight": 531,
+      "clientWidth": 299,
+      "scrollHeight": 970,
+      "scrollTop": 439.3333435058594,
+      "scrollWidth": 299
+    },
+    "documentWidth": 320,
+    "focus": "Rate this Place",
+    "focusedBounds": {
+      "bottom": 537.3333435058594,
+      "top": 493.3333435058594
+    },
+    "viewport": [
+      320,
+      568
+    ]
+  }
+]
